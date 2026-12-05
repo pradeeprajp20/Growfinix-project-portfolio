@@ -1,40 +1,50 @@
 # Growfinix-project-portfolio
-Pradeep Raj – Portfolio Website 🚀
 
-Welcome to my personal portfolio website!
+# ROXX – Modern Authentication UI 🔐
 
-I developed this portfolio as part of my Web Development Internship at Growfinix. This project showcases my profile, educational background, technical skills, projects, and learning journey.
+A stylish, responsive and interactive authentication frontend developed as part of my internship at **Growfinix**.
 
-I am excited to gain practical experience, improve my web development skills, and explore new technologies through this internship.
+## 🚀 About the Project
 
-🛠️ Technologies Used
+ROXX is a modern authentication user interface that provides Login and Signup screens with a clean design, interactive features, and a responsive layout.
+
+## ✨ Key Features
+
+- Modern Login and Signup interface
+- Responsive design
+- Dark Mode and Light Mode
+- Email validation
+- Password strength indicator
+- Show/Hide password functionality
+- Confirm password validation
+- Forgot Password popup
+- Social Login UI:
+  - Google
+  - GitHub
+  - Facebook
+  - Twitter
+- Interactive toast notifications
+
+## 💻 Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
 
-🎓 Education
+## 🎯 Learning Outcomes
 
-- B.E. Computer Science and Engineering – Panimalar Engineering College
-- Diploma in Computer Engineering – Sri Durga Devi Polytechnic College
-- Diploma Overall Percentage: 91%
+- Improved frontend development skills.
+- Learned JavaScript DOM manipulation.
+- Practiced form validation.
+- Created responsive web layouts.
+- Improved UI/UX design skills.
 
-🏆 Achievement
+## ⚠️ Important Note
 
-- NPTEL Java Certification – 94%
+This is a frontend-only demo. Login, registration, password recovery and social login buttons do not perform real authentication. Backend integration and OAuth configuration are required for real authentication.
 
-👨‍💻 About Me
+## 👨‍💻 Internship
 
-I am a Computer Science and Engineering student passionate about Web Development, Java Programming, and Software Development.
-
-Currently working as a Web Development Intern at Growfinix.
-
-📧 Contact
-
-Email: 27pradeepraj@gmail.com
-Linkedin : www.linkedin.com/in/pradeepraj-p-890aa7426
-Thank you for visiting my portfolio! 😊
-
-Learning | Building | Growing 🚀
+Developed as part of my internship task at Growfinix.
 
 #Growfinix #GrowfinixInternship #WebDevelopment #WebDeveloper #InternshipJourney #InternshipExperience #FrontendDevelopment #HTML #CSS #JavaScript #FullStackDevelopment #SoftwareDevelopment #ComputerScience #EngineeringStudent #LearningAndGrowing #TechJourney #BuildInPublic #FutureDeveloper @Growfinix
